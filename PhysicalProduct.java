@@ -1,4 +1,4 @@
-package com.java.lab.blc.june24;
+
 
 public class PhysicalProduct extends Product
 {

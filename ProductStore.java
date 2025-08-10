@@ -1,10 +1,5 @@
-package com.java.lab.elc.june24;
 
 import java.util.Scanner;
-
-import com.java.lab.blc.june24.DigitalProduct;
-import com.java.lab.blc.june24.PhysicalProduct;
-import com.java.lab.blc.june24.Product;
 
 public class ProductStore 
 {
