@@ -1,59 +1,31 @@
-# 💳 Java Payment Processing System
+# 🛒 Java Product Store System
 
-A simple Java console-based application that simulates a basic payment process.  
-It allows users to make payments using **Cash**, **Credit Card**, or **Debit Card** — showcasing the use of **method overloading** and user input handling with the `Scanner` class.
+A **Java-based product management application** that allows store owners to manage products efficiently.  
+This system supports **adding, updating, deleting, searching, and displaying** products through a simple console interface.  
+Built using **Object-Oriented Programming (OOP)** principles, it’s lightweight, extensible, and easy to integrate with databases in the future.
 
 ---
 
 ## 📌 Features
 
-- Console menu with 3 payment methods
-- Input validation for card numbers
-- Uses method overloading to process different types of payments
-- Displays formatted payment summary for users
+- ➕ **Add Products** – Insert new product details such as name, price, and quantity.
+- ✏ **Update Products** – Modify existing product information.
+- ❌ **Delete Products** – Remove items from the inventory.
+- 🔍 **Search Products** – Find products by name or ID.
+- 📃 **List Products** – Display all products in stock.
+- 💾 **In-Memory Data Storage** – Uses Java Collections for quick access.
 
 ---
 
-## 🧱 Technologies Used
+## 🛠 Tech Stack
 
-- Java
-- Object-Oriented Programming (OOP)
-- Method Overloading
-- Scanner class for input
-
----
-
-## 📂 Files
-
-- `Payment.java`: Contains overloaded `makePayment` methods for:
-  - Cash
-  - Credit Card
-  - Debit Card
-- `PaymentProcess.java`: Contains the main method with menu logic and input handling
+| Technology | Purpose |
+|------------|---------|
+| **Java (JDK 8+)** | Core programming language |
+|   In-memory storage & data handling |
+| **IDE** | VS Code / IntelliJ / Eclipse |
 
 ---
 
-## 🚀 How to Run
-
-Compile and run using terminal or VS Code:
-
-```bash
-javac Payment.java PaymentProcess.java
-java PaymentProcess
-```
-
----
-
-## 🧾 Sample Menu
-
-```
----------------------------------------Payment Menu----------------------------------------
-Please select any one method from the menu :
-         1) Payment by using Cash :
-         2) Payment by using Credit Card :
-         3) Payment by using Debit Card :
-Enter the choice:
-```
-
----
+## 📂 Project Structure
 
